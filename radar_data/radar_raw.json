@@ -1,5 +1,16 @@
 [
   {
+    "naam": "Agriport A7",
+    "plaats": "Middenmeer",
+    "gemeente": "Hollands Kroon",
+    "provincie_code": "NH",
+    "bedrijven": "8",
+    "fase": "Exploiteren: Exploitatie",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit, Warmte, Anders"
+  },
+  {
     "naam": "Project HAZ",
     "plaats": "Herveld",
     "gemeente": "Overbetuwe",
@@ -308,7 +319,7 @@
     "energiedrager": "Elektriciteit"
   },
   {
-    "naam": "Medel (bestaand)",
+    "naam": "Medel",
     "plaats": "Tiel",
     "gemeente": "Tiel",
     "provincie_code": "GE",
@@ -352,7 +363,7 @@
     "energiedrager": "Elektriciteit"
   },
   {
-    "naam": "Medel (nieuw)",
+    "naam": "Energy Hub Medel (uitbreiding)",
     "plaats": "Tiel",
     "gemeente": "Tiel",
     "provincie_code": "GE",
@@ -825,6 +836,17 @@
     "energiedrager": "Elektriciteit"
   },
   {
+    "naam": "3H",
+    "plaats": "Heijen",
+    "gemeente": "Gennep",
+    "provincie_code": "LI",
+    "bedrijven": "3",
+    "fase": "Verkennen: Verkenning",
+    "netbeheerder": "Enexis",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
     "naam": "Terschelling",
     "plaats": "West",
     "gemeente": "Terschelling",
@@ -921,17 +943,6 @@
     "fase": "Verkennen: Initiatief & inzicht",
     "netbeheerder": "Enexis",
     "status": "On hold",
-    "energiedrager": "Elektriciteit"
-  },
-  {
-    "naam": "Waterlaat 2",
-    "plaats": "Bergeijk",
-    "gemeente": "Bergeijk",
-    "provincie_code": "NB",
-    "bedrijven": "2",
-    "fase": "Realisatie: Contract",
-    "netbeheerder": "Enexis",
-    "status": "Actief",
     "energiedrager": "Elektriciteit"
   },
   {
@@ -1494,6 +1505,17 @@
     "netbeheerder": "Westland Infra",
     "status": "Actief",
     "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "SZN Hessenpoort",
+    "plaats": "Zwolle",
+    "gemeente": "Zwolle",
+    "provincie_code": "OV",
+    "bedrijven": "0",
+    "fase": "Plannen & Ontwerpen: Ontwerp",
+    "netbeheerder": "Enexis",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit, Waterstof"
   },
   {
     "naam": "Avermieden/ Eekerpolder",

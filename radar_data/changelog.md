@@ -1,7 +1,13 @@
-# Radar-update 2026-11-16
+# Radar-update 2026-11-23
 
-- Radar bevat **287** initiatieven
-- Dataset telt nu **625** hubs (+0 nieuw)
+- Radar bevat **289** initiatieven
+- Dataset telt nu **629** hubs (+4 nieuw)
+
+## 4 nieuwe hubs
+- **Medel** — Tiel (Gelderland) | Fase 1: Verkennen | 0 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **Energy Hub Medel (uitbreiding)** — Tiel (Gelderland) | Fase 4: Exploiteren | 0 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **Agriport A7** — Middenmeer (Noord-Holland) | Fase 4: Exploiteren | 8 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **SZN Hessenpoort** — Zwolle (Overijssel) | Fase 2: Plannen & Ontwerpen | 0 bedr | Enexis | Actief _(GPS handmatig aanvullen)_
 
 ## 14 fasewijzigingen
 - **Energiehub Hoogveld**: Fase 2: Plannen & Ontwerpen → Fase 1: Verkennen

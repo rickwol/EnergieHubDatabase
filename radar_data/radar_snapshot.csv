@@ -36,6 +36,7 @@ Eekterveld,Vaassen,Epe,GE,0,Realisatie: Onbekend,Liander,Actief,Elektriciteit
 Electricity Campus,Arnhem,Arnhem,GE,1,Realisatie: Implementatie,Liander,Actief,"Elektriciteit, Anders, Fossiele bronnen (o.a. WKK)"
 Energy Hub Europaweg Heerde,Heerde,Heerde,GE,6,Plannen & Ontwerpen: Ontwerp,Liander,Actief,"Elektriciteit, Nog niet bekend"
 Energy Hub Horsthoek,Heerde,Heerde,GE,4,Verkennen: Initiatief & inzicht,Liander,Actief,"Elektriciteit, Nog niet bekend"
+Energy Hub Medel (uitbreiding),Tiel,Tiel,GE,0,Exploiteren: Exploitatie,Liander,Actief,Elektriciteit
 Fastned,Beesd,West Betuwe,GE,3,Verkennen: Onbekend,Liander,Actief,Elektriciteit
 H2O,Hattem,Hattem,GE,0,Plannen & Ontwerpen: Ontwerp,Liander,Actief,Elektriciteit
 Harderwijk Lorentz I+II,Harderwijk,Harderwijk,GE,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
@@ -45,8 +46,7 @@ Hofskamp,Varsseveld,Oude IJsselstreek,GE,0,Verkennen: Verkenning,Liander,Actief,
 Innofase Duiven,Duiven,Duiven,GE,7,Realisatie: Contract,Liander,Actief,"Elektriciteit, Warmte, Waterstof"
 Lingezegen Energy,Bemmel,Lingewaard,GE,10,Realisatie: Onbekend,Liander,Actief,"Elektriciteit, Warmte, Anders"
 MCEH De Harselaar,Barneveld,Barneveld,GE,25,Plannen & Ontwerpen: Ontwerpcriteria,Liander,Actief,"Waterstof, Elektriciteit"
-Medel (bestaand),Tiel,Tiel,GE,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
-Medel (nieuw),Tiel,Tiel,GE,0,Exploiteren: Exploitatie,Liander,Actief,Elektriciteit
+Medel,Tiel,Tiel,GE,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
 Nieuw BT,Hedel,Maasdriel,GE,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
 Noviotech Campus,Nijmegen,Nijmegen,GE,3,Verkennen: Onbekend,Liander,Actief,Elektriciteit
 Oldebroek Laagveen,Oldebroek,Oldebroek,GE,3,Verkennen: Onbekend,Liander,Actief,Elektriciteit
@@ -71,6 +71,7 @@ Zevenaar 7Poort II,Zevenaar,Zevenaar,GE,3,Verkennen: Onbekend,Liander,Actief,Ele
 Avermieden/ Eekerpolder,Tussen Scheemda en Zuidbroek,Oldambt,GR,0,Realisatie: Onbekend,Enexis,Actief,Elektriciteit
 Energiegemeenschap Lauwersoog,Lauwersoog,Het Hogeland,GR,18,Plannen & Ontwerpen: Ontwerp,Enexis,Actief,"Elektriciteit, Waterstof"
 Laadplein Roodehaan,Groningen,Groningen,GR,0,Verkennen: Verkenning,Enexis,Actief,Elektriciteit
+3H,Heijen,Gennep,LI,3,Verkennen: Verkenning,Enexis,Actief,Elektriciteit
 Ashorst,Horst,Horst aan de Maas,LI,0,Verkennen: Verkenning,Enexis,Actief,"Elektriciteit, Warmte, Groen gas, Fossiele bronnen (o.a. WKK)"
 Beatrixhaven,Maastricht,Maastricht,LI,5,Realisatie: Contract,Enexis,Gestopt,Elektriciteit
 Bosscherveld,Maastricht,Maastricht,LI,5,Verkennen: Verkenning,Enexis,Actief,"Elektriciteit, Warmte"
@@ -150,12 +151,12 @@ Theodorushaven/ Noordland/DePoort,Bergen op Zoom,Bergen op Zoom,NB,10,Verkennen:
 Verduurzaming Bedrijventerrein Elzenburg-de Geer Oss,Oss,Oss,NB,15,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 Verkenning Energiehub Breda International Airport,Bosschenhoofd,Halderberge,NB,2,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 Vorstengrafdonk,Oss,Oss,NB,4,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
-Waterlaat 2,Bergeijk,Bergeijk,NB,2,Realisatie: Contract,Enexis,Actief,Elektriciteit
 Westerhoven,Westerhoven,Bergeijk,NB,5,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 e-Hub Majoppeveld,Roosendaal,Roosendaal,NB,11,Plannen & Ontwerpen: Analyse,Enexis,Actief,Elektriciteit
 energiehub de Brand,'s-Hertogenbosch,'s-Hertogenbosch,NB,29,Verkennen: Verkenning,Enexis,Actief,Elektriciteit
 haalbaarheidsstudie Nobisweg Asten,Asten,Asten,NB,16,Verkennen: Verkenning,Enexis,Gestopt,Elektriciteit
 Achtersluispolder,Zaandam,Zaanstad,NH,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
+Agriport A7,Middenmeer,Hollands Kroon,NH,8,Exploiteren: Exploitatie,Liander,Actief,"Elektriciteit, Warmte, Anders"
 Alton,Heerhugowaard,Dijk en Waard,NH,20,Verkennen: Verkenning,Liander,Actief,"Elektriciteit, Warmte"
 Arenapoort / Johan Cruyff Arena,Amsterdam,Amsterdam,NH,10,Plannen & Ontwerpen: Ontwerpcriteria,Liander,Actief,Elektriciteit
 Baanstee-Noord,Purmerend,Waterland,NH,5,Plannen & Ontwerpen: Ontwerp,Liander,Actief,Elektriciteit
@@ -240,6 +241,7 @@ Rotbrink,Ommen,Ommen,OV,0,Verkennen: Onbekend,Enexis,Actief,Elektriciteit
 SEH A1 bedrijvenpark,Deventer,Deventer,OV,0,Exploiteren: Exploitatie,Enexis,Actief,Elektriciteit
 SEH ATT,Vriezenveen,Twenterand,OV,0,Verkennen: Onbekend,Enexis,Actief,Elektriciteit
 SEH Broeklanden,Hardenberg,Hardenberg,OV,13,Realisatie: Implementatie,Enexis,Actief,Elektriciteit
+SZN Hessenpoort,Zwolle,Zwolle,OV,0,Plannen & Ontwerpen: Ontwerp,Enexis,Actief,"Elektriciteit, Waterstof"
 Smart Energy Hub Nieuwleusen,Nieuwleusen,Dalfsen,OV,3,Plannen & Ontwerpen: Onbekend,Enexis,Actief,Elektriciteit
 Stepelo,Haaksbergen,Haaksbergen,OV,0,Plannen & Ontwerpen: Onbekend,Enexis,Actief,Elektriciteit
 Technology Base,Enschede,Enschede,OV,3,Verkennen: Onbekend,Enexis,Actief,Elektriciteit
