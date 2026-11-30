@@ -147,10 +147,12 @@ Hapert,Hapert,Bladel,NB,8,Verkennen: Verkenning,Enexis,Actief,Elektriciteit
 Lokaal Collectief Energiesysteem / LCE,Veghel,Meierijstad,NB,20,Plannen & Ontwerpen: Ontwerp,Enexis,Actief,"Elektriciteit, Warmte, Koude, Waterstof, Nog niet bekend"
 Luyksgestel,Luyksgestel,Bergeijk,NB,5,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 REC Rucphen,Rucphen,Rucphen,NB,6,Plannen & Ontwerpen: Ontwerp,Enexis,Actief,Elektriciteit
+Schaapsloop,Valkenswaard,Valkenswaard,NB,15,Plannen & Ontwerpen: Analyse,Enexis,Actief,Elektriciteit
 Theodorushaven/ Noordland/DePoort,Bergen op Zoom,Bergen op Zoom,NB,10,Verkennen: Initiatief & inzicht,Enexis,Actief,"Elektriciteit, Warmte, Anders"
 Verduurzaming Bedrijventerrein Elzenburg-de Geer Oss,Oss,Oss,NB,15,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 Verkenning Energiehub Breda International Airport,Bosschenhoofd,Halderberge,NB,2,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 Vorstengrafdonk,Oss,Oss,NB,4,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
+Waterlaat 2,Bergeijk,Bergeijk,NB,2,Realisatie: Contract,Enexis,Actief,Elektriciteit
 Westerhoven,Westerhoven,Bergeijk,NB,5,Verkennen: Initiatief & inzicht,Enexis,Actief,Elektriciteit
 e-Hub Majoppeveld,Roosendaal,Roosendaal,NB,11,Plannen & Ontwerpen: Analyse,Enexis,Actief,Elektriciteit
 energiehub de Brand,'s-Hertogenbosch,'s-Hertogenbosch,NB,29,Verkennen: Verkenning,Enexis,Actief,Elektriciteit
@@ -193,7 +195,7 @@ Project DOEN-2,Wormerveer,Zaanstad,NH,10,Plannen & Ontwerpen: Analyse,Liander,Ac
 Royal Flora Holland,Aalsmeer,Aalsmeer,NH,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
 Schakelstation Boekelermeer hub,Alkmaar,Alkmaar,NH,0,Plannen & Ontwerpen: Ontwerp,Liander,Actief,Elektriciteit
 Schiphol Trade Park (SADC),Hoofddorp,Haarlemmermeer,NH,15,Exploiteren: Exploitatie,Liander,Actief,"Elektriciteit, Fossiele bronnen (o.a. WKK)"
-Sloterdijk Westpoort,Amsterdam,Amsterdam,NH,0,Verkennen: Initiatief & inzicht,Liander,Actief,Elektriciteit
+Sloterdijk Westpoort,Amsterdam,Amsterdam,NH,0,Plannen & Ontwerpen: Analyse,Liander,Actief,Elektriciteit
 Smart Grid Walstroom,Den Helder,Den Helder,NH,3,Verkennen: Verkenning,Liander,Actief,Elektriciteit
 Texels Eigen Energiegemeenschap,Texel,Texel,NH,10,Plannen & Ontwerpen: Analyse,Liander,Actief,"Elektriciteit, Warmte, Groen gas, Nog niet bekend"
 Texels Eigen Energiegemeenschap (TEE),Texel,Texel,NH,0,Verkennen: Verkenning,Liander,On hold,Elektriciteit
@@ -265,6 +267,7 @@ Dekker Hout,Vianen,Vijfheerenlanden,UT,1,Exploiteren: Exploitatie,Stedin,Actief,
 E.M.C.U. Energiehub Lage Weide,Utrecht,Utrecht,UT,4,Exploiteren: Exploitatie,Stedin,Actief,Elektriciteit
 EHUB Mijdrecht-Duurzaamheidspartners,Mijdrecht,De Ronde Venen,UT,20,Verkennen: Verkenning,Stedin,On hold,Elektriciteit
 Energie Samenwerkingsentiteit Papendorp,Utrecht,Utrecht,UT,3,Plannen & Ontwerpen: Ontwerpcriteria,Stedin,Actief,"Warmte, Elektriciteit, Koude, Fossiele bronnen (o.a. WKK)"
+Energiehub Soestdijkse Grachten,Soest,Soest,UT,4,Realisatie: Contract,Stedin,Actief,Elektriciteit
 Factorij De Vendel,Veenendaal,Veenendaal,UT,5,Verkennen: Initiatief & inzicht,Stedin,Actief,"Elektriciteit, Warmte"
 Het Ambacht,Veenendaal,Veenendaal,UT,10,Verkennen: Verkenning,Stedin,Actief,"Elektriciteit, Warmte, Koude"
 Hysolar Nieuwegein,Nieuwegein,Nieuwegein,UT,3,Exploiteren: Exploitatie,Stedin,Actief,"Waterstof, Elektriciteit"
@@ -276,9 +279,11 @@ Nieuwegein 't Klooster,Nieuwegein,Nieuwegein,UT,0,Verkennen: Initiatief & inzich
 Nijvercampus Veenendaal,veenendaal,Veenendaal,UT,7,Plannen & Ontwerpen: Analyse,Stedin,Actief,"Elektriciteit, Warmte, Koude"
 Renswoude De Hooge Hoek,Renswoude,Renswoude,UT,0,Verkennen: Initiatief & inzicht,Stedin,Gestopt,Elektriciteit
 Smart Energy Hub Remmerden Rhenen,Rhenen,Rhenen,UT,4,Realisatie: Contract,Stedin,Actief,Elektriciteit
+Soestdijkse grachten,Soest,Soest,UT,4,Realisatie: Contract,Stedin,Actief,Elektriciteit
 Willeskop-Krekenburg Montfoort,Montfoort,Montfoort,UT,4,Verkennen: Verkenning,Stedin,Actief,Elektriciteit
 Bontepolder,Sluiskil,Terneuzen,ZE,0,Exploiteren: Exploitatie,Stedin,Actief,Elektriciteit
 Goes De Poel,Goes,Goes,ZE,10,Verkennen: Initiatief & inzicht,Stedin,Actief,Elektriciteit
+Quistenburg,Borsele,Borsele,ZE,3,Realisatie: Implementatie,Stedin,Actief,Elektriciteit
 REC Tholen,Tholen,Tholen,ZE,10,Exploiteren: Exploitatie,Enexis,Actief,"Elektriciteit, Waterstof"
 Smart Grid Arnestein,Middelburg,Middelburg,ZE,6,Realisatie: Contract,Stedin,Actief,Elektriciteit
 Ambachtezoom,Wouw,Hendrik-Ido-Ambacht,ZH,0,Plannen & Ontwerpen: Ontwerp,Stedin,Actief,Elektriciteit

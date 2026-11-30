@@ -1,5 +1,38 @@
 [
   {
+    "naam": "Energiehub Soestdijkse Grachten",
+    "plaats": "Soest",
+    "gemeente": "Soest",
+    "provincie_code": "UT",
+    "bedrijven": "4",
+    "fase": "Realisatie: Contract",
+    "netbeheerder": "Stedin",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Schaapsloop",
+    "plaats": "Valkenswaard",
+    "gemeente": "Valkenswaard",
+    "provincie_code": "NB",
+    "bedrijven": "15",
+    "fase": "Plannen & Ontwerpen: Analyse",
+    "netbeheerder": "Enexis",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Waterlaat 2",
+    "plaats": "Bergeijk",
+    "gemeente": "Bergeijk",
+    "provincie_code": "NB",
+    "bedrijven": "2",
+    "fase": "Realisatie: Contract",
+    "netbeheerder": "Enexis",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
     "naam": "Agriport A7",
     "plaats": "Middenmeer",
     "gemeente": "Hollands Kroon",
@@ -62,6 +95,17 @@
     "bedrijven": "10",
     "fase": "Plannen & Ontwerpen: Ontwerpcriteria",
     "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Soestdijkse grachten",
+    "plaats": "Soest",
+    "gemeente": "Soest",
+    "provincie_code": "UT",
+    "bedrijven": "4",
+    "fase": "Realisatie: Contract",
+    "netbeheerder": "Stedin",
     "status": "Actief",
     "energiedrager": "Elektriciteit"
   },
@@ -1063,6 +1107,17 @@
     "bedrijven": "9",
     "fase": "Verkennen: Verkenning",
     "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Quistenburg",
+    "plaats": "Borsele",
+    "gemeente": "Borsele",
+    "provincie_code": "ZE",
+    "bedrijven": "3",
+    "fase": "Realisatie: Implementatie",
+    "netbeheerder": "Stedin",
     "status": "Actief",
     "energiedrager": "Elektriciteit"
   },
@@ -3096,7 +3151,7 @@
     "gemeente": "Amsterdam",
     "provincie_code": "NH",
     "bedrijven": "0",
-    "fase": "Verkennen: Initiatief & inzicht",
+    "fase": "Plannen & Ontwerpen: Analyse",
     "netbeheerder": "Liander",
     "status": "Actief",
     "energiedrager": "Elektriciteit"
