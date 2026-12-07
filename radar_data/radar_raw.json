@@ -1,5 +1,16 @@
 [
   {
+    "naam": "'t Heen-Zuid",
+    "plaats": "Katwijk aan Zee",
+    "gemeente": "Katwijk",
+    "provincie_code": "ZH",
+    "bedrijven": "3",
+    "fase": "Realisatie: Contract",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
     "naam": "Energiehub Soestdijkse Grachten",
     "plaats": "Soest",
     "gemeente": "Soest",
@@ -411,7 +422,7 @@
     "plaats": "Tiel",
     "gemeente": "Tiel",
     "provincie_code": "GE",
-    "bedrijven": "0",
+    "bedrijven": "8",
     "fase": "Exploiteren: Exploitatie",
     "netbeheerder": "Liander",
     "status": "Actief",

@@ -1,12 +1,10 @@
-# Radar-update 2026-11-30
+# Radar-update 2026-12-07
 
-- Radar bevat **294** initiatieven
-- Dataset telt nu **632** hubs (+3 nieuw)
+- Radar bevat **295** initiatieven
+- Dataset telt nu **633** hubs (+1 nieuw)
 
-## 3 nieuwe hubs
-- **Energiehub Soestdijkse Grachten** — Soest (Utrecht) | Fase 3: Realiseren | 4 bedr | Stedin | Actief _(GPS handmatig aanvullen)_
-- **Soestdijkse grachten** — Soest (Utrecht) | Fase 3: Realiseren | 4 bedr | Stedin | Actief _(GPS handmatig aanvullen)_
-- **Quistenburg** — Borsele (Zeeland) | Fase 3: Realiseren | 3 bedr | Stedin | Actief _(GPS handmatig aanvullen)_
+## 1 nieuwe hubs
+- **'t Heen-Zuid** — Katwijk aan Zee (Zuid-Holland) | Fase 3: Realiseren | 3 bedr | Liander | Actief _(GPS handmatig aanvullen)_
 
 ## 15 fasewijzigingen
 - **Energiehub Hoogveld**: Fase 2: Plannen & Ontwerpen → Fase 1: Verkennen

@@ -36,7 +36,7 @@ Eekterveld,Vaassen,Epe,GE,0,Realisatie: Onbekend,Liander,Actief,Elektriciteit
 Electricity Campus,Arnhem,Arnhem,GE,1,Realisatie: Implementatie,Liander,Actief,"Elektriciteit, Anders, Fossiele bronnen (o.a. WKK)"
 Energy Hub Europaweg Heerde,Heerde,Heerde,GE,6,Plannen & Ontwerpen: Ontwerp,Liander,Actief,"Elektriciteit, Nog niet bekend"
 Energy Hub Horsthoek,Heerde,Heerde,GE,4,Verkennen: Initiatief & inzicht,Liander,Actief,"Elektriciteit, Nog niet bekend"
-Energy Hub Medel (uitbreiding),Tiel,Tiel,GE,0,Exploiteren: Exploitatie,Liander,Actief,Elektriciteit
+Energy Hub Medel (uitbreiding),Tiel,Tiel,GE,8,Exploiteren: Exploitatie,Liander,Actief,Elektriciteit
 Fastned,Beesd,West Betuwe,GE,3,Verkennen: Onbekend,Liander,Actief,Elektriciteit
 H2O,Hattem,Hattem,GE,0,Plannen & Ontwerpen: Ontwerp,Liander,Actief,Elektriciteit
 Harderwijk Lorentz I+II,Harderwijk,Harderwijk,GE,0,Verkennen: Verkenning,Liander,Actief,Elektriciteit
@@ -286,6 +286,7 @@ Goes De Poel,Goes,Goes,ZE,10,Verkennen: Initiatief & inzicht,Stedin,Actief,Elekt
 Quistenburg,Borsele,Borsele,ZE,3,Realisatie: Implementatie,Stedin,Actief,Elektriciteit
 REC Tholen,Tholen,Tholen,ZE,10,Exploiteren: Exploitatie,Enexis,Actief,"Elektriciteit, Waterstof"
 Smart Grid Arnestein,Middelburg,Middelburg,ZE,6,Realisatie: Contract,Stedin,Actief,Elektriciteit
+'t Heen-Zuid,Katwijk aan Zee,Katwijk,ZH,3,Realisatie: Contract,Liander,Actief,Elektriciteit
 Ambachtezoom,Wouw,Hendrik-Ido-Ambacht,ZH,0,Plannen & Ontwerpen: Ontwerp,Stedin,Actief,Elektriciteit
 Distripark en Kil III,Malachiet,Dordrecht,ZH,0,Plannen & Ontwerpen: Ontwerp,Stedin,Actief,Elektriciteit
 Energiehub Fascinatio,Capelle aan den IJssel,Capelle aan den IJssel,ZH,7,Plannen & Ontwerpen: Analyse,Stedin,Actief,Elektriciteit
