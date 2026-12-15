@@ -1,5 +1,16 @@
 [
   {
+    "naam": "GDS Ecofactorij",
+    "plaats": "Apeldoorn",
+    "gemeente": "Apeldoorn",
+    "provincie_code": "GE",
+    "bedrijven": "25",
+    "fase": "Exploiteren: Exploitatie",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
     "naam": "'t Heen-Zuid",
     "plaats": "Katwijk aan Zee",
     "gemeente": "Katwijk",

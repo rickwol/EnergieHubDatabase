@@ -1,10 +1,10 @@
-# Radar-update 2026-12-07
+# Radar-update 2026-12-15
 
-- Radar bevat **295** initiatieven
-- Dataset telt nu **633** hubs (+1 nieuw)
+- Radar bevat **296** initiatieven
+- Dataset telt nu **634** hubs (+1 nieuw)
 
 ## 1 nieuwe hubs
-- **'t Heen-Zuid** — Katwijk aan Zee (Zuid-Holland) | Fase 3: Realiseren | 3 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **GDS Ecofactorij** — Apeldoorn (Gelderland) | Fase 4: Exploiteren | 25 bedr | Liander | Actief _(GPS handmatig aanvullen)_
 
 ## 15 fasewijzigingen
 - **Energiehub Hoogveld**: Fase 2: Plannen & Ontwerpen → Fase 1: Verkennen
