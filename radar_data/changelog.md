@@ -1,10 +1,17 @@
-# Radar-update 2026-12-15
+# Radar-update 2026-12-21
 
-- Radar bevat **296** initiatieven
-- Dataset telt nu **634** hubs (+1 nieuw)
+- Radar bevat **304** initiatieven
+- Dataset telt nu **642** hubs (+8 nieuw)
 
-## 1 nieuwe hubs
-- **GDS Ecofactorij** — Apeldoorn (Gelderland) | Fase 4: Exploiteren | 25 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+## 8 nieuwe hubs
+- **Energiehub De Munt (Wellermunt)** — Emmeloord (Flevoland) | Fase 2: Plannen & Ontwerpen | 9 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **De Rode Draad** — Bant (Flevoland) | Fase 2: Plannen & Ontwerpen | 16 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **Energiecoöperatie BEL (Brummen, Eerbeek, Loenen)** — Brummen (Gelderland) | Fase 2: Plannen & Ontwerpen | 8 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **Energy Hub SRN** — Roermond (Limburg) | Fase 1: Verkennen | 5 bedr | Enexis | Actief _(GPS handmatig aanvullen)_
+- **Energiehub Vosdonk-Noord** — Etten-Leur (Noord-Brabant) | Fase 2: Plannen & Ontwerpen | 2 bedr | Enexis | Actief _(GPS handmatig aanvullen)_
+- **Energiehub Cornelis Douwes - Oostzaan** — Amsterdam (Noord-Holland) | Fase 1: Verkennen | 4 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **Energiehub Maessloot** — Katwijk aan den Rijn (Zuid-Holland) | Fase 1: Verkennen | 5 bedr | Liander | Actief _(GPS handmatig aanvullen)_
+- **'t Heen-Midden** — Katwijk aan Zee (Zuid-Holland) | Fase 1: Verkennen | 0 bedr | Liander | Actief _(GPS handmatig aanvullen)_
 
 ## 15 fasewijzigingen
 - **Energiehub Hoogveld**: Fase 2: Plannen & Ontwerpen → Fase 1: Verkennen

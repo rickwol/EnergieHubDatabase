@@ -1,11 +1,88 @@
 [
   {
+    "naam": "Energiehub De Munt (Wellermunt)",
+    "plaats": "Emmeloord",
+    "gemeente": "Noordoostpolder",
+    "provincie_code": "FL",
+    "bedrijven": "9",
+    "fase": "Plannen & Ontwerpen: Analyse",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "De Rode Draad",
+    "plaats": "Bant",
+    "gemeente": "Noordoostpolder",
+    "provincie_code": "FL",
+    "bedrijven": "16",
+    "fase": "Plannen & Ontwerpen: Analyse",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Energiecoöperatie BEL (Brummen, Eerbeek, Loenen)",
+    "plaats": "Brummen",
+    "gemeente": "Brummen",
+    "provincie_code": "GE",
+    "bedrijven": "8",
+    "fase": "Plannen & Ontwerpen: Analyse",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Energy Hub SRN",
+    "plaats": "Roermond",
+    "gemeente": "Roermond",
+    "provincie_code": "LI",
+    "bedrijven": "5",
+    "fase": "Verkennen: Initiatief & inzicht",
+    "netbeheerder": "Enexis",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Energiehub Vosdonk-Noord",
+    "plaats": "Etten-Leur",
+    "gemeente": "Etten-Leur",
+    "provincie_code": "NB",
+    "bedrijven": "2",
+    "fase": "Plannen & Ontwerpen: Ontwerp",
+    "netbeheerder": "Enexis",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
     "naam": "GDS Ecofactorij",
     "plaats": "Apeldoorn",
     "gemeente": "Apeldoorn",
     "provincie_code": "GE",
     "bedrijven": "25",
     "fase": "Exploiteren: Exploitatie",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Energiehub Maessloot",
+    "plaats": "Katwijk aan den Rijn",
+    "gemeente": "Katwijk",
+    "provincie_code": "ZH",
+    "bedrijven": "5",
+    "fase": "Verkennen: Verkenning",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "'t Heen-Midden",
+    "plaats": "Katwijk aan Zee",
+    "gemeente": "Katwijk",
+    "provincie_code": "ZH",
+    "bedrijven": "0",
+    "fase": "Verkennen: Verkenning",
     "netbeheerder": "Liander",
     "status": "Actief",
     "energiedrager": "Elektriciteit"
@@ -1612,6 +1689,17 @@
     "provincie_code": "FL",
     "bedrijven": "0",
     "fase": "Plannen & Ontwerpen: Ontwerp",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
+    "naam": "Energiehub Cornelis Douwes - Oostzaan",
+    "plaats": "Amsterdam",
+    "gemeente": "Amsterdam",
+    "provincie_code": "NH",
+    "bedrijven": "4",
+    "fase": "Verkennen: Verkenning",
     "netbeheerder": "Liander",
     "status": "Actief",
     "energiedrager": "Elektriciteit"
