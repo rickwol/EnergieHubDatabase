@@ -1,5 +1,27 @@
 [
   {
+    "naam": "Bedrijventerrein Schiebroek Energiepositief",
+    "plaats": "Rotterdam",
+    "gemeente": "Rotterdam",
+    "provincie_code": "ZH",
+    "bedrijven": "16",
+    "fase": "Realisatie: Onbekend",
+    "netbeheerder": "Stedin",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit, Warmte"
+  },
+  {
+    "naam": "Energiehub Grote Polder",
+    "plaats": "Zoeterwoude",
+    "gemeente": "Zoeterwoude",
+    "provincie_code": "ZH",
+    "bedrijven": "5",
+    "fase": "Verkennen: Verkenning",
+    "netbeheerder": "Liander",
+    "status": "Actief",
+    "energiedrager": "Elektriciteit"
+  },
+  {
     "naam": "Energiehub De Munt (Wellermunt)",
     "plaats": "Emmeloord",
     "gemeente": "Noordoostpolder",
